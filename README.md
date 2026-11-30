@@ -147,7 +147,7 @@
 ## Technology Stack
 
 <!-- TECHNOLOGY_STACK_START -->
-`Linux` · `Kali Linux` · `Wazuh` · `Splunk` · `Sysmon` · `Nmap` · `TCP/IP` · `Git` · `scikit-learn` · `PHP` · `Python` · `Jupyter Notebook` · `CSS` · `HTML` · `JavaScript` · `TypeScript` · `Java` · `Shell` · `TSQL` · `C` · `Makefile`
+`Linux` · `Kali Linux` · `Wazuh` · `Splunk` · `Sysmon` · `Nmap` · `TCP/IP` · `Git` · `scikit-learn` · `PHP` · `Jupyter Notebook` · `Python` · `CSS` · `HTML` · `JavaScript` · `Shell` · `Java` · `C` · `Makefile`
 <!-- TECHNOLOGY_STACK_END -->
 
 ## All Public Projects
@@ -176,7 +176,6 @@ Every public repository is included below, grouped by the kind of work it demons
 
 | Project | What it covers |
 |---|---|
-| [Personal Portfolio](https://github.com/PrudenceMatrix/my-portfolio) | A personal portfolio website built with TypeScript. |
 | [PrudenceMatrix](https://github.com/PrudenceMatrix/PrudenceMatrix) | GitHub Portfolio  |
 | [Student Placement Management System](https://github.com/PrudenceMatrix/iosss-student-placement-system) | A PHP and database system for managing student school placement. |
 
@@ -188,13 +187,6 @@ Every public repository is included below, grouped by the kind of work it demons
 | [Credit Scoring Model](https://github.com/PrudenceMatrix/CodeAlpha_CreditScoringModel) | A Python and scikit-learn project that predicts credit risk from historical financial data. |
 | [Disease Prediction Model](https://github.com/PrudenceMatrix/CodeAlpha_DiseasePredictionModel) | A Python project exploring disease prediction with a machine-learning model. |
 | [Handwritten Character Recognition](https://github.com/PrudenceMatrix/CodeAlpha_HandwrittenCharacterRecognition) | A Python project focused on recognizing handwritten characters. |
-
-### ⚙️ Software Development
-
-| Project | What it covers |
-|---|---|
-| [Java Simple Casino Game](https://github.com/PrudenceMatrix/JAVA_Simple_Casino_Game) | A small casino game project implemented in Java. |
-| [Personal Contact Manager](https://github.com/PrudenceMatrix/Personal-Contact-Manager) | A Python application for managing personal contacts. |
 <!-- REPOSITORIES_END -->
 
 ## GitHub at a Glance
@@ -202,9 +194,9 @@ Every public repository is included below, grouped by the kind of work it demons
 <!-- GITHUB_STATS_START -->
 | Public repositories | Followers | Following | Stars across public repositories |
 |:---:|:---:|:---:|:---:|
-| **16** | **2** | **13** | **12** |
+| **13** | **2** | **13** | **9** |
 
-**Languages detected across public repositories:** `Python` · `Jupyter Notebook` · `PHP` · `CSS` · `HTML` · `JavaScript` · `TypeScript` · `Java` · `Shell` · `TSQL`
+**Languages detected across public repositories:** `Jupyter Notebook` · `Python` · `PHP` · `CSS` · `HTML` · `JavaScript` · `Shell` · `Java` · `C` · `Makefile`
 
 <sub>Public GitHub data · refreshed 2026-11-30</sub>
 <!-- GITHUB_STATS_END -->
