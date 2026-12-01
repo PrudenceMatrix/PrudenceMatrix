@@ -162,6 +162,7 @@ Every public repository is included below, grouped by the kind of work it demons
 | [Cybersecurity Labs & CTF Writeups](https://github.com/PrudenceMatrix/networkwalks-cybersecurity-ctf-writeups) | Documented hands-on cybersecurity labs and challenge write-ups. |
 | [SOC Level 1 Analyst Labs](https://github.com/PrudenceMatrix/soc-level-1-analyst) | Hands-on SOC labs covering Wazuh, Splunk, Sysmon, detections, playbooks, and incident reports. |
 | [Web Application Security Assessment](https://github.com/PrudenceMatrix/mediroza-hospital-pentesti-final-week4) | Authorized security assessment with documented findings, evidence and remediation analysis. |
+| [autonomous-pentest-engine](https://github.com/PrudenceMatrix/autonomous-pentest-engine) · **NEW** | AI-powered penetration testing engine for authorized security assessments, combining specialized agents, security tools, vulnerability analysis, evidence verification, and automated reporting. |
 | [Cybersecurity Lab Setup](https://github.com/PrudenceMatrix/NETWORKWALKS-B082-WK1-PM1-CYBERSECURITY-LAB-SETUP) | An isolated Kali Linux lab setup for learning security assessment and defensive operations. |
 | [h4cker Security Reference (Fork)](https://github.com/PrudenceMatrix/h4cker) · Fork | A fork of a broad, community-maintained collection of cybersecurity and ethical hacking references. |
 
@@ -194,11 +195,11 @@ Every public repository is included below, grouped by the kind of work it demons
 <!-- GITHUB_STATS_START -->
 | Public repositories | Followers | Following | Stars across public repositories |
 |:---:|:---:|:---:|:---:|
-| **13** | **2** | **13** | **9** |
+| **14** | **2** | **13** | **9** |
 
 **Languages detected across public repositories:** `Jupyter Notebook` · `Python` · `PHP` · `CSS` · `HTML` · `JavaScript` · `Shell` · `Java` · `C` · `Makefile`
 
-<sub>Public GitHub data · refreshed 2026-11-30</sub>
+<sub>Public GitHub data · refreshed 2026-12-01</sub>
 <!-- GITHUB_STATS_END -->
 
 ---
