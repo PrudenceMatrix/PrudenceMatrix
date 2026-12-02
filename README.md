@@ -147,7 +147,7 @@
 ## Technology Stack
 
 <!-- TECHNOLOGY_STACK_START -->
-`Linux` · `Kali Linux` · `Wazuh` · `Splunk` · `Sysmon` · `Nmap` · `TCP/IP` · `Git` · `scikit-learn` · `PHP` · `Jupyter Notebook` · `Python` · `CSS` · `HTML` · `JavaScript` · `Shell` · `Java` · `C` · `Makefile`
+`Linux` · `Kali Linux` · `Wazuh` · `Splunk` · `Sysmon` · `Nmap` · `TCP/IP` · `Git` · `scikit-learn` · `PHP` · `Jupyter Notebook` · `Python` · `CSS` · `HTML` · `JavaScript` · `Shell` · `Java` · `C` · `Dockerfile` · `Mako` · `Makefile`
 <!-- TECHNOLOGY_STACK_END -->
 
 ## All Public Projects
@@ -197,9 +197,9 @@ Every public repository is included below, grouped by the kind of work it demons
 |:---:|:---:|:---:|:---:|
 | **14** | **2** | **13** | **9** |
 
-**Languages detected across public repositories:** `Jupyter Notebook` · `Python` · `PHP` · `CSS` · `HTML` · `JavaScript` · `Shell` · `Java` · `C` · `Makefile`
+**Languages detected across public repositories:** `Jupyter Notebook` · `Python` · `PHP` · `CSS` · `HTML` · `JavaScript` · `Shell` · `Java` · `C` · `Dockerfile`
 
-<sub>Public GitHub data · refreshed 2026-12-01</sub>
+<sub>Public GitHub data · refreshed 2026-12-02</sub>
 <!-- GITHUB_STATS_END -->
 
 ---
